@@ -6,7 +6,7 @@ Full-Stack & Backend Developer focused on **Node.js, TypeScript, MERN stack, and
 - 🌱 Deepening my skills in **Backend TypeScript, System Design, and Docker**
 - 🤝 Open-source contributor (**AsoBeast**, **Nutstore eo2weave**, **QuietChat**)
 - 💼 Open to entry-level / trainee **Full-Stack MERN or Backend Developer** roles
-- 📫 Reach out: **[LinkedIn]((https://www.linkedin.com/in/mitesh-rathod611/))** · **[Email](mailto:rathodmitesh881@gmail.com)** 
+- 📫 Reach out: **[LinkedIn](https://www.linkedin.com/in/mitesh-rathod611/)** · **[Email](mailto:rathodmitesh881@gmail.com)** 
 
 ---
 
